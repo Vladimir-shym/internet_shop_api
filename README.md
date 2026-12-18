@@ -6,6 +6,8 @@
 ## Установка и запуск
 
 Для запуска понадобится Python 3.13.
+git clone https://github.com/Vladimir-shym/internet_shop_api.git
+cd internet_shop_api
 
 1. Склонировать репозиторий и перейти в папку проекта.
 2. Создать виртуальное окружение:
